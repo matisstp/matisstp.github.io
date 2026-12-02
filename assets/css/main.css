@@ -3747,3 +3747,20 @@ p, li {
     white-space: nowrap;
     text-align: center;
 }
+
+/* SECTION MES PROJETS */
+
+.projet-carte {
+    background: rgba(170, 125, 225, 0.25);
+    border: 1px solid rgba(230, 205, 255, 0.4);
+    border-radius: 16px;
+    padding: 30px;
+    margin-top: 25px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.projet-carte:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(25, 5, 55, 0.25);
+}
