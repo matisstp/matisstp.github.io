@@ -1,0 +1,114 @@
+
+---
+title: "Les investissements sportifs de l'Arabie saoudite"
+subtitle: "Influence internationale et légitimité domestique"
+author: "Matis St-Pierre"
+lang: fr
+title-block-style: none
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    toc-location: left
+    number-sections: true
+    code-fold: true
+    code-tools: true
+    embed-resources: true
+    smooth-scroll: true
+---
+
+<div style="min-height: 900px; display: flex; flex-direction: column; justify-content: space-between; padding: 60px 30px; font-family: 'Times New Roman', serif; font-size: 16px; text-align: center;">
+
+<div style="text-align: right;">
+ST-PIERRE, Matis
+</div>
+
+<div>
+Outils numériques en sciences sociales<br>
+POL-6078 - 87958
+</div>
+
+<div>
+Remise finale du site web
+</div>
+
+<div>
+Travail présenté à<br>
+M. Adrien Cloutier
+</div>
+
+<div>
+Département de science politique<br>
+Université Laval<br>
+11 décembre 2026
+</div>
+
+</div>
+
+<hr>
+
+# Question de recherche et hypothèse
+
+## *Question de recherche*
+Depuis 2016, l'Arabie Saoudite a considérablement intensifié ses investissements dans les initiatives sportives, notamment dans le cadre de sa stratégie nationale connue sous le nom de Vision 2030. Outre que pour répondre à des intérêts à première vue économiques, ces investissements peuvent répondre aussi à des objectifs politiques et sociaux, notamment l’accroissement de l’influence internationale du pays, ainsi que des bénéfices liés à la légitimation politique intérieure, notamment dans le cadre d’un régime autoritaire.
+
+Cependant, le constat est que toutes les initiatives ne bénéficient pas réellement de la même intensité des investissements. Cette réalisation pousse donc à la question de recherche suivante :
+Dans quelle mesure la combinaison des bénéfices anticipés d’influence internationale et de légitimation intérieure explique-t-elle la variation de l’intensité des investissements dans les initiatives sportives saoudiennes?
+
+Le but de cette recherche est donc d’analyser ces investissements dans différentes initiatives sportives pour comprendre la logique derrière les mécanismes qui pourraient expliquer la variabilité de l’intensité des investissements de l’État saoudien et ses institutions de 2016 à 2026, dans le cadre de la Vision 2030.
+
+## *Revue de la littérature*
+Après avoir consulté la littérature scientifique, celle-ci donne trois principales pistes théoriques pouvant permettre de comprendre la stratégie d’investissement saoudienne : le soft power, la légitimation politique intérieure et la diversification stratégique.
+
+La première piste théorique est principalement guidée par les travaux de Joseph Nye (2019) qui permettent de conceptualiser la recherche d’influence internationale via le soft power. Ajouté à cela, Grix et Houlihan (2024) transposent cette logique aux événements sportifs en expliquant comment ils peuvent contribuer dans une stratégie de rayonnement international.
+
+Pour ce qui est du deuxième mécanisme, Gerschewski (2013) aborde la légitimation politique comme étant un des piliers de la survie des régimes autoritaires, expliquant son importance pour les dirigeants voulant se maintenir au pouvoir. Grix et Brannagan (2024) et Favre (2025) permettent de réfléchir à sa transposition dans le domaine sportif, notamment via la construction d’une identité nationale et la satisfaction des attentes populaires. 
+
+Finalement, les travaux de Qin et Razali (2025) sur le strategic hedging (la diversification économique) permettent de réfléchir à une explication concurrentielle aux deux premières pistes théoriques. Selon leur contribution, l’intensité des investissements sportifs saoudiens serait davantage orientée par une orientation économique, notamment dans une dynamique de préparation de l’après-pétrole. 
+
+Bien que ces contributions théoriques permettent de réfléchir à un modèle causal de la logique derrière l’intensité des investissements sportifs, aucune d’entre elles ne permet réellement à elle-seule de l’expliquer. Cette recherche propose donc de combiner les mécanismes de bénéfices politiques d’influence internationale et de légitimation intérieure afin d’examiner leur possibilité explicative pour comprendre la variabilité des investissements sportifs saoudiens.
+
+## *Hypothèse de recherche*
+À la lumière du corpus théorique, l’argument théorique repose donc sur une double fonction politique du sport, qui constitue en même temps une plateforme d’interactions internationales et une source de divertissement et d’épanouissement pour les populations.
+
+L’argument qui guide cette recherche est donc que lorsque les décideurs politiques anticipent qu’une initiative sportive permettra de répondre simultanément à des besoins d’influence internationale et de légitimation intérieure, ils seront davantage incités à intensifier leurs investissements dans cette initiative.
+
+H1 : Les initiatives sportives combinant un potentiel élevé d’influence internationale et de légitimation intérieure font l’objet d’investissements financiers plus importants que les initiatives ne répondant qu’à un seul de ces objectifs, à conditions comparables.
+
+Explication concurrente : L’intensité des investissements sportifs saoudiens est davantage déterminée par le potentiel de contribution des initiatives à la diversification économique du pays.
+
+Les variables indépendantes qui seront étudiées dans cette recherche sont le potentiel d’influence internationale anticipé (X1) et le potentiel de légitimation intérieur anticipé (X2). La variable dépendante est l’intensité des investissements financiers engagés par l’État saoudien et ses institutions (Y). Finalement, l’explication concurrent sera étudiée comme el potentiel de contribution à la diversification économique.
+
+![Mécanisme causal de la recherche](images/modele_causal.png){#fig-modele width=85% fig-align="center"}
+
+## *Outils numériques mobilisés*
+Pour cette section, plusieurs outils numériques ont été mobilisés pour faciliter la tâche. Premièrement, Google Scholar et Sofia pour effectuer la recherche littéraire et accéder à une grande quantité de sources pertinentes pour la recherche (notamment pour toutes les sources de la section 1.3). À l’aide de mots-clés de recherche, cela a permis de cibler directement des sources pertinentes pour le corpus théorique du travail.  
+
+Aussi, ChatGPT a été utilisé pour concevoir une question de recherche davantage robuste et scientifiquement acceptable. En effet, bien que des ébauches de la question de recherche s’enlignaient toutes vers cette même direction, parfois la formulation pouvait laisser entendre un présupposé théorique, était trop longue ou était conceptuellement floue. En utilisant cet outil, il fut possible de condenser la question dans sa version actuelle.
+
+Finalement, Word a été utilisé pour comptabiliser le corpus théorique de la recherche. Notamment lors de la rédaction du devis de recherche, un fichier Word a été créé pour lister et enregistrer toutes les sources pouvant être pertinentes pour ce dernier. Le tri et la bibliographie ont ensuite été faits manuellement dans le fichier.
+
+# Collecte de données
+
+## Présentation des outils
+
+## Démarche de collecte
+
+## Présentation des données
+
+# Analyse et visualisation des données
+
+## Présentation des outils
+
+## Visualisation des données
+
+## Interprétation des résultats
+
+# Discussion
+
+## Justification des choix d'outils
+
+## Limites de la démarche
+
+# Bibliographie
