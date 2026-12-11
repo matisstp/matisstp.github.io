@@ -1,8 +1,5 @@
 
 ---
-title: "Les investissements sportifs de l'Arabie saoudite"
-subtitle: "Influence internationale et légitimité domestique"
-author: "Matis St-Pierre"
 lang: fr
 title-block-style: none
 format:
@@ -18,35 +15,46 @@ format:
     smooth-scroll: true
 ---
 
-<div style="min-height: 900px; display: flex; flex-direction: column; justify-content: space-between; padding: 60px 30px; font-family: 'Times New Roman', serif; font-size: 16px; text-align: center;">
+```{=html}
+<div style="min-height: 650px; display: flex; flex-direction: column; justify-content: space-between; padding: 40px 20px; font-family: inherit; text-align: center;">
 
-<div style="text-align: right;">
-ST-PIERRE, Matis
-</div>
+  <div style="text-align: right; font-size: 0.95rem;">
+    ST-PIERRE, Matis
+  </div>
 
-<div>
-Outils numériques en sciences sociales<br>
-POL-6078 - 87958
-</div>
-
-<div>
-Remise finale du site web
-</div>
+  <div style="font-size: 1.05rem;">
+    Outils numériques en sciences sociales<br>
+    POL-6078 – 87958
+  </div>
 
 <div>
-Travail présenté à<br>
-M. Adrien Cloutier
+  <div style="font-size: 1.8rem; font-weight: 600;">
+    Remise finale du site Web
+  </div>
+
+  <div style="width: 65px; height: 3px; background: #315C4C; margin: 12px auto 6px auto;"></div>
+
+  <div style="font-size: 1.3rem; font-weight: 400;">
+    Projet de recherche
+  </div>
 </div>
 
-<div>
-Département de science politique<br>
-Université Laval<br>
-11 décembre 2026
-</div>
+
+  <div style="font-size: 1rem;">
+    Travail présenté à<br>
+    M. Adrien Cloutier
+  </div>
+
+  <div style="font-size: 0.95rem;">
+    Département de science politique<br>
+    Université Laval<br><br>
+    11 décembre 2026
+  </div>
 
 </div>
-
 <hr>
+```
+
 
 # Question de recherche et hypothèse
 
@@ -85,30 +93,176 @@ Les variables indépendantes qui seront étudiées dans cette recherche sont le 
 ## *Outils numériques mobilisés*
 Pour cette section, plusieurs outils numériques ont été mobilisés pour faciliter la tâche. Premièrement, Google Scholar et Sofia pour effectuer la recherche littéraire et accéder à une grande quantité de sources pertinentes pour la recherche (notamment pour toutes les sources de la section 1.3). À l’aide de mots-clés de recherche, cela a permis de cibler directement des sources pertinentes pour le corpus théorique du travail.  
 
-Aussi, ChatGPT a été utilisé pour concevoir une question de recherche davantage robuste et scientifiquement acceptable. En effet, bien que des ébauches de la question de recherche s’enlignaient toutes vers cette même direction, parfois la formulation pouvait laisser entendre un présupposé théorique, était trop longue ou était conceptuellement floue. En utilisant cet outil, il fut possible de condenser la question dans sa version actuelle.
+Aussi, ChatGPT a été utilisé pour concevoir une question de recherche davantage robuste et scientifiquement acceptable, ainsi que pour réviser la validité de ma rédaction et suggérer des recommandations. En effet, bien que des ébauches de la question de recherche s’enlignaient toutes vers cette même direction, parfois la formulation pouvait laisser entendre un présupposé théorique, était trop longue ou était conceptuellement floue. En utilisant cet outil, il fut possible de condenser la question dans sa version actuelle.
 
 Finalement, Word a été utilisé pour comptabiliser le corpus théorique de la recherche. Notamment lors de la rédaction du devis de recherche, un fichier Word a été créé pour lister et enregistrer toutes les sources pouvant être pertinentes pour ce dernier. Le tri et la bibliographie ont ensuite été faits manuellement dans le fichier.
 
 # Collecte de données
+Pour ce qui est de la section de la collecte de données, vu le cadre de ce travail, pour simplifier celui-ci et étant donné que le projet présenté consiste à la fois à mon mémoire de maîtrise, l’explication concurrente ne sera pas testée, et seulement 3 initiatives sportives (de la panoplie disponible pour l’étude) seront étudiées. L’analyse documentaire sera réalisée à l’aide de la base de données Eureka. Pour chaque initiative, un seul article sera sélectionné pour démontrer comment se déroulerait la collecte d’information. Cette restriction découle de la portée limitée du travail, et sera augmentée lors de la vraie recherche.
 
-## Présentation des outils
+## *Présentation des outils*
+Le premier outil numérique qui sera employé pour cette section est la base de données Eureka. Il s'agit d'une base de données multidisciplinaire et à la fois un moteur de recherche qui donne accès à plusieurs titres d’actualités. Le choix de cet outil repose premièrement sur la quantité de sources disponibles qui est très élevée, ainsi que sa réputation dans le domaine de la recherche et sa disponibilité pour les étudiants de l’Université Laval. Via cet outil, le but sera, à l’aide de mots-clés et de période concise, de trouver des articles qui permettront d’étudiés les initiatives sélectionnées pour tester l’argument théorique du travail.
 
-## Démarche de collecte
+Le deuxième outil numérique employé est ChatGPT notamment pour concevoir la structure de cette section, comme soutien pour résoudre certaines problématiques concernant la recherche via mots-clés sur le site d’Eureka, ainsi que pour réviser la validité de ma rédaction, suggérer des recommandations et m'indiquer comment réaliser une liste à puces dans Quarto.
 
-## Présentation des données
+Finalement, Word est aussi utilisé pour comptabiliser les données. Sa facilité d’accès et ma connaissance avancée du logiciel facilitent le choix de ce dernier.
+
+## *Démarche de collecte*
+Comme mentionné plus haut, la démarche de collecte sera d'utiliser Eureka pour aller chercher des articles qui permettront d'identifier la présence ou l'absence des variables indépendantes dans les trois initiatives, ainsi que le montant total de l'investissement et la période qu'il désigne (si disponible).
+
+La première initiative qui sera étudiée sera l’acquisition du club de soccer Newcastle United en Angleterre, en 2021. Cette acquisition est notamment largement documentée, rendant son étude plus facile (disponibilité des données). 
+
+-	**Mots-clés :** « Newcastle United », « PIF », « takeover »
+
+La deuxième initiative qui sera testée sera l’initiative LIV Golf, aussi en 2022. Il s’agit d’investissements ayant une forte portée internationale. 
+
+-	**Mots clés :** « LIV Golf », « Saudi Arabia », « Investment »
+
+Finalement, le développement de la Saudi Pro League en 2023 sera aussi étudié, permettant à la fois d’analyser les bénéfices de légitimation intérieure anticipés, ainsi que ceux de visibilité internationale.
+
+-	**Mots clés :** « Saudi Pro League » « investment » « PIF »
+
+Pour chaque initiative, les éléments qui seront recensés sont : le montant de l’investissement et la période couverte (si disponible) (Y), des éléments témoignant du potentiel d’influence internationale anticipé (X1), des éléments témoignant du potentiel de légitimation intérieure (X2), et les références documentaires
+
+Échelle de codage : 
+
+- **0** (Absent), **1** (Marginal), **2** (Secondaire), **3** (Central), **NA** (Indéterminé)
+
+## *Présentation des données*
+Il convient maintenant de présenter les résultats de ma collecte de données. Il faut toutefois préciser ici qu'il s'agit d'une analyse exploratoire et que les résultats trouvés le sont également. Évidemment, dans le cadre de ma recherche officielle, ils seront davantage détaillés, et plus de sources ainsi que d’initiatives seront codées.
+
+[Initiative 1 : Achat de Newcastle United]{.underline}
+
+- **Date de l’article** : 7 octobre 2021 (recherche du 1er janvier 2021 au 7 octobre 2021, 152 résultats)
+
+- **Montant total de la transaction** : 300 M£ (408 M$ USD)
+
+- **Investisseurs** : PIF, PCP Capital Partners et RB Sports & Media
+
+- **Contribution du PIF** : 80 %, environ 326,4 M$ USD (hypothèse d'une contribution proportionnelle à cette participation, le PIF achetant à 80 % les parts du club)
+
+- **Source** : Weaver, J. (2021). _Saudi-led consortium completes Newcastle United takeover_. AFP. 
+
+Codage :
+
+- **X1** : 1 - Notoriété internationale de Newcastle United souligné par le gouverneur du PIF
+
+- **X2** : NA – Aucun objectif explicitement documenté
+
+- **Y** : 326,4 M$ USD – Contribution estimée du PIF
+
+[Initiative 2 : LIV Golf Invitational Series]{.underline}
+
+- **Date de l’article** : 28 juin 2022 (recherche du 1er mars 2022 au 30 juin 2022, 133 résultats)
+
+- **Investisseur** : PIF
+
+- **Montant total rapporté** : 250 M$ USD
+
+- **Source** : Keating, S. (2022). _« Golf-Saudi-backed LIV Series a force for good », says DeChambeau_. Reuteurs. 
+
+Codage:
+
+- **X1**: 1 – Organisation de tournois internationaux, accueil de golfeurs de renommée internationale (indice indirect, d’où la codification 1)
+
+- **X2**: NA – Aucun objectif mentionné
+
+- **Y**: 250 M$ USD
+
+[Initiative 3 : Saudi Pro League]{.underline}
+
+- **Date de l’article**: 8 septembre 2023 (recherche du 1er juin au 30 septembre 2023, 87 résultats obtenus)
+
+- **Montant total des dépenses de transfert**: 957 M$ USD
+
+- **Investisseurs**: clubs de la Saudi Pro League, dont les quatre clubs concernés par le projet d'investissement et de privatisation du PIF (Al-Hilal, Al-Nassr, Al-Ittihad et Al-Ahli)
+
+- **Source**: Nair, A. (2023). _Saudi clubs spent almost $1 bln in transfer window, trail only Premier League_. Reuters. 
+
+
+Codage:
+
+- **X1**: 2 – Pas directement mentionné, mais volonté de recruter joueurs de renommée mondiale et de faire de la ligue une des meilleures au monde
+
+- **X2**: 3 - Directeur sportif de la ligue reconnaît explicitement la volonté offrir du divertissement de qualité et des modèles à la population saoudienne
+
+- **Y**: 957 M$ USD au mercato estival 2023 – Approximatif, indicateur, ne correspond pas à l’argent investit par le PIF mais plutôt aux transferts dépensés par les clubs de la ligue. 
+
+- **Limite**: Le lien avec le PIF provient du subventionnement des clubs de la Saudi Pro League. Ce n'est donc pas le PIF directement qui achète les joueurs. 
+
+
 
 # Analyse et visualisation des données
+Après avoir collecté certaines données dans l'analyse exploratoire, il convenait par la suite de concevoir des graphiques pour faciliter leur interprétation. À l'aide de quelques outils numériques, il a été possible de faire comme tel.
 
-## Présentation des outils
+## *Présentation des outils*
+Premièrement, pour la visualisation des outils, Positron et R ont été utilisés pour la génération des deux graphiques. Pour se faire, les packages ggplot2 (création des graphiques), dplyr (manipulation des données) et tidyr (restructuration), qui avaient déjà été téléchargés lors de ce cours, ont été mobilisés. Le choix de ce langage est de ces package se base sur l’accessibilité vu sa gratuité, sa popularité dans le champ des sciences sociales et sa communauté d’utilisateur qui permet le recours à celle-ci pour éclairer certains questionnements.
 
-## Visualisation des données
+Par la suite, ChatGPT a aussi été utilisé pour guider la création de graphique dans Positron, notamment lorsqu’il y avait des bugs avec le langage R dans la console, ou pour suggérer des suggestions artistiques pour le graphique. L’outil a été utilisé vu sa facilité d’utilisation, l’accès à son édition « Pro » et par continuité avec les autres étapes de ce travail.
 
-## Interprétation des résultats
+
+## *Visualisation des données*
+Les données récoltées lors de la collecte peuvent donc être visualisées sous la forme de deux tableaux pour faciliter leur interprétation:
+
+![Montants financiers documentés pour les trois initiatives sportives](images/graphique1.png){#fig-investissements width=95% fig-align="center"}
+
+![Comparaison des scores des variables indépendantes](images/graphique2.png){#fig-variables width=95% fig-align="center"}
+
+## *Interprétation des résultats*
+À l'aide des deux graphiques, il devient facile de dégager plusieurs constats:
+
+- **Premier constat**: La Saudi Pro League est l'initiative présentant le plus gros montant investi documenté des trois initiatives étudiées.
+
+- **Deuxième constat**: Selon le codage, elle est aussi celle où le potentiel d'influence internationale est le plus élevé.
+
+- **Troisième constat**: Elle est la seule où un potentiel de légitimation interne a pu être établit.
+
+- **Lien avec H1**: Les résultats préliminaires provenant de la collecte de données semble être compatibles avec l'hypothèse du travail.
+
+Donc, cette collecte de données à plus petite échelle permet du moins de relever la pertinence de faire un projet de recherche plus large sur le même sujet. En effet, la présence d'une relation s'apparentant à celle présente dans l'argument théorique mérite d'être davantage étudiée.
+
+**Nuance méthodologique**: Ces résultats ne permettent toutefois pas d'établir une relation causale entre les variables étudiées plus haut. Il y a des valeurs manquantes, un très faible nombre d'initiatives testées (petit N) et la comparatibilité relativement limitée entre les initiatives limitent la confirmation de l'hypothèse.
 
 # Discussion
+À la suite de la réalisation de ce projet, il convient de faire un bilan pour réviser les différentes étapes qui ont été réalisées, spécifier davantage l'utilisation des outils et discuter des limites qui sont ressorties.
 
-## Justification des choix d'outils
+## *Justification des choix d'outils*
+Voici donc un bilan des outils utilisés pour ce projet de recherche, et la justification qui l’accompagne. Premièrement, Google Scholar et Sofia ont été utilisés pour accéder à la littérature scientifique nécessaire à la construction du cadre théorique du projet. Le choix de ces deux outils se base principalement sur leur accessibilité (en tant qu’étudiant de l’Université Laval) et sa réputation dans le champ de la recherche scientifique pour le premier. Pour l’entreposage des sources, un document Word a été utilisé. Il ne s’agit pas de la méthode favorisée par certains (notamment avec l’existence de logiciels comme Zotero), mais ce choix se base sur la facilité d’exploiter l’interface du logiciel selon mes compétences. 
 
-## Limites de la démarche
+Pour la collecte de données, la base de données Eureka a été employée. Le choix de cet outil se base sur sa grande accessibilité pour un étudiant de l’Université Laval, sa réputation dans le champ de la recherche qualitative, et surtout la possibilité de créer une documentation de recherche exhaustive en détaillant les nombreux filtres de recherche qui peuvent être appliqués dans le moteur de recherche d’Eureka pour accéder aux sources. Pour le traitement des données, Positron et R ont été employés, entre autres en raison de la reproductibilité possible de l’analyse, les nombreuses options de personnalisation, leur popularité dans le champ des sciences sociales et pour la conservation facile du code. 
 
-# Bibliographie
+ChatGPT a aussi été utilisé pour encadrer plusieurs étapes de cette recherche. De la formulation de la question de recherche au traitement des données, cet outil d’IA m’a permis de valider la robustesse des propos que j’avançais, de vérifier et corriger (de façon indirecte) des paragraphes, de guider le processus de création des graphiques avec le langage R et de structurer la présentation de ce travail.
+
+Quarto a été utilisé pour la rédaction, la création et l’intégration des données de ce document. Il s’agit encore une fois d’un outil reconnu en sciences sociales, très facile d’utilisation comparément à d’autres options (par exemple, LaTeX) et est un logiciel libre. Toutefois, la rédaction du projet a été faite dans un document Word, et a ensuite été recopiée dans un Quarto, où les mobilisations restantes (création de sections, caractères spéciaux, etc.) ont été réalisées.
+
+Finalement, pour la publication du projet sur le site web, Git et GitHub ont été mobilisés, notamment pour assurer une transparence de la démarche, pour suivre la progression de façon publique (d’où l’utilisation d’un logiciel de versionnage réputé comme GitHub), pour sa grande communauté d’utilisateurs et sa popularité dans le champ de la recherche scientifique.  
+
+Dans l'ensemble le choix des outils se base davantage autour de trois critères important pour la recherche: la traçabilité, la transparence et surtout la réplicabilité de la démarche. Les outils mobilisés dans ce travail permettent donc en grande partie, mis à part l'utilisation de l'IA qui est toutefois bien documentée, d'en arriver à ces objectifs
+
+## *Limites de la démarche*
+Pour ce qui est des limites maintenant, il convient de différencier deux catégories de limites qui sont venues affecter les résultats et la réalisation de ce projet, soit les limites méthodologiques ainsi que les limites liées aux outils. Il convient de les identifier, par souci de transparence.
+
+Pour ce qui est des limites méthodologiques, six ont été identifiées tout au long du processus de réalisation du projet. Premièrement, il y a un nombre restreint d’initiatives (3) qui ont été choisies pour la collecte de données, ce qui affaiblit la robustesse de la relation trouvée. Aussi, le fait de sélectionner un seul article par initiative n’offre qu’une documentation partielle des motivations politiques saoudiennes. Il y a une certaine subjectivité du codage qui peut amener un certain biais d’interprétation des objectifs politiques saoudiens, quoique chaque interprétation ait été expliquée. Il y a aussi une hétérogénéité des données financières qui rendait la comparaison entre les initiatives difficile. Aussi, les valeurs manquantes des deux premières initiatives (les « NA ») empêchent d’évaluer pleinement l’hypothèse du projet. Finalement, l’absence de contrôle pour l’explication concurrente rend l’établissement d’une relation causale impossible. Évidemment, la majorité de ces limites sont liées au cadre du projet et découlent de choix arbitraires répondant à des contraintes de temps. Lorsque sera réalisé le véritable projet, toutes ces limites seront adressées pour éviter un maximum de biais et renforcer la validité de la relation qui serait possiblement découverte. 
+
+Pour ce qui est des limites liées aux outils, les données récoltées sont très sensibles à la disponibilité des articles sur Eureka, avec les mots-clés et la période précise sélectionnée. Aussi, la couverture médiatique des initiatives reste une limite qui se doit d’être considérée, variant grandement d’une initiative à l’autre. Pour ce qui est de R, la qualité des visualisations générées se veut évidemment tributaire des données récoltées, leur sophistication ne compensant aucunement pour les limites de la collecte. Finalement, ChatGPT en soi est un outil à utiliser avec grande prudence. Malgré sa pertinence pour encadrer les différentes étapes du projet, il reste qu’un humain doit toujours vérifier chacune des suggestions ou interactions du modèle d’IA, et par souci d’intégrité doit lui-même faire les manipulations et la rédaction de son projet puisque le chercheur assume pleinement les résultats qui en découlent.
+
+
+# Bibliographie {.unnumbered .titre-biblio}
+
+Favre, L. (2025). Saudi Arabia's Strategic Use of Sport in the Forging of a New National Identity. *Sports Law, Policy & Diplomacy Journal, 3*(2), 43–92.
+
+Gerschewski, J. (2013). The Three Pillars of Stability: Legitimation, Repression, and Co-optation in Autocratic Regimes. *Democratization, 20*(1), 13–38.
+
+Grix, J. et Brannagan, P. M. (2024). Authoritarian States and Global Sport: The Contested Cases of Qatar, the UAE and Saudi Arabia. *Social Sciences, 13*(12), 701.
+
+Grix, J. et Houlihan, B. (2024). Sports Mega-Events as Part of a Nation's Soft Power Strategy: The Cases of Germany (2006) and the UK (2012). *The British Journal of Politics & International Relations, 16*(4), 572–596.
+
+Keating, S. (2022, 28 juin). *Golf-Saudi-backed LIV Series a force for good, says DeChambeau*. Reuters.
+
+Nair, A. (2023, 8 septembre). *Saudi clubs spent almost $1 bln in transfer window, trail only Premier League*. Reuters.
+
+Nye, J. (2019). Soft Power and the Public Diplomacy Revisited. *The Hague Journal of Diplomacy 14*, 1–14.
+
+Qin, Q. et Razali, S. Z. (2025). Strategic Hedging in a Multipolar World: Saudi Arabia’s Foreign Policy Transformation Under « Vision 2030 ». *Journal of Liberty and International Affairs, 11*(3), 72–89
+
+Weaver, J. (2021, 7 octobre). *Saudi-led consortium completes Newcastle United takeover*. Agence France-Presse.
