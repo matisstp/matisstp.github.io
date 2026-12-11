@@ -14,6 +14,11 @@ format:
     embed-resources: true
     smooth-scroll: true
 ---
+<style>
+p {
+  text-align: justify;
+}
+</style>
 
 ```{=html}
 <div style="min-height: 650px; display: flex; flex-direction: column; justify-content: space-between; padding: 40px 20px; font-family: inherit; text-align: center;">
