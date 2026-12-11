@@ -86,12 +86,12 @@ H1 : Les initiatives sportives combinant un potentiel élevé d’influence inte
 
 Explication concurrente : L’intensité des investissements sportifs saoudiens est davantage déterminée par le potentiel de contribution des initiatives à la diversification économique du pays.
 
-Les variables indépendantes qui seront étudiées dans cette recherche sont le potentiel d’influence internationale anticipé (X1) et le potentiel de légitimation intérieur anticipé (X2). La variable dépendante est l’intensité des investissements financiers engagés par l’État saoudien et ses institutions (Y). Finalement, l’explication concurrent sera étudiée comme el potentiel de contribution à la diversification économique.
+Les variables indépendantes qui seront étudiées dans cette recherche sont le potentiel d’influence internationale anticipé (X1) et le potentiel de légitimation intérieure anticipé (X2). La variable dépendante est l’intensité des investissements financiers engagés par l’État saoudien et ses institutions (Y). Finalement, l’explication concurrente sera étudiée comme le potentiel de contribution à la diversification économique.
 
 ![Mécanisme causal de la recherche](images/modele_causal.png){#fig-modele width=85% fig-align="center"}
 
 ## *Outils numériques mobilisés*
-Pour cette section, plusieurs outils numériques ont été mobilisés pour faciliter la tâche. Premièrement, Google Scholar et Sofia pour effectuer la recherche littéraire et accéder à une grande quantité de sources pertinentes pour la recherche (notamment pour toutes les sources de la section 1.3). À l’aide de mots-clés de recherche, cela a permis de cibler directement des sources pertinentes pour le corpus théorique du travail.  
+Pour cette section, plusieurs outils numériques ont été mobilisés pour faciliter la tâche. Premièrement, Google Scholar et Sofia pour effectuer la recherche littéraire et accéder à une grande quantité de sources pertinentes pour la recherche (notamment pour toutes les sources de la section 1.2). À l’aide de mots-clés de recherche, cela a permis de cibler directement des sources pertinentes pour le corpus théorique du travail.  
 
 Aussi, ChatGPT a été utilisé pour concevoir une question de recherche davantage robuste et scientifiquement acceptable, ainsi que pour réviser la validité de ma rédaction et suggérer des recommandations. En effet, bien que des ébauches de la question de recherche s’enlignaient toutes vers cette même direction, parfois la formulation pouvait laisser entendre un présupposé théorique, était trop longue ou était conceptuellement floue. En utilisant cet outil, il fut possible de condenser la question dans sa version actuelle.
 
@@ -101,7 +101,7 @@ Finalement, Word a été utilisé pour comptabiliser le corpus théorique de la 
 Pour ce qui est de la section de la collecte de données, vu le cadre de ce travail, pour simplifier celui-ci et étant donné que le projet présenté consiste à la fois à mon mémoire de maîtrise, l’explication concurrente ne sera pas testée, et seulement 3 initiatives sportives (de la panoplie disponible pour l’étude) seront étudiées. L’analyse documentaire sera réalisée à l’aide de la base de données Eureka. Pour chaque initiative, un seul article sera sélectionné pour démontrer comment se déroulerait la collecte d’information. Cette restriction découle de la portée limitée du travail, et sera augmentée lors de la vraie recherche.
 
 ## *Présentation des outils*
-Le premier outil numérique qui sera employé pour cette section est la base de données Eureka. Il s'agit d'une base de données multidisciplinaire et à la fois un moteur de recherche qui donne accès à plusieurs titres d’actualités. Le choix de cet outil repose premièrement sur la quantité de sources disponibles qui est très élevée, ainsi que sa réputation dans le domaine de la recherche et sa disponibilité pour les étudiants de l’Université Laval. Via cet outil, le but sera, à l’aide de mots-clés et de période concise, de trouver des articles qui permettront d’étudiés les initiatives sélectionnées pour tester l’argument théorique du travail.
+Le premier outil numérique qui sera employé pour cette section est la base de données Eureka. Il s'agit d'une base de données multidisciplinaire et à la fois un moteur de recherche qui donne accès à plusieurs titres d’actualités. Le choix de cet outil repose premièrement sur la quantité de sources disponibles qui est très élevée, ainsi que sa réputation dans le domaine de la recherche et sa disponibilité pour les étudiants de l’Université Laval. Via cet outil, le but sera, à l’aide de mots-clés et de période concise, de trouver des articles qui permettront d’étudier les initiatives sélectionnées pour tester l’argument théorique du travail.
 
 Le deuxième outil numérique employé est ChatGPT notamment pour concevoir la structure de cette section, comme soutien pour résoudre certaines problématiques concernant la recherche via mots-clés sur le site d’Eureka, ainsi que pour réviser la validité de ma rédaction, suggérer des recommandations et m'indiquer comment réaliser une liste à puces dans Quarto.
 
@@ -145,7 +145,7 @@ Il convient maintenant de présenter les résultats de ma collecte de données. 
 
 Codage :
 
-- **X1** : 1 - Notoriété internationale de Newcastle United souligné par le gouverneur du PIF
+- **X1** : 1 - Notoriété internationale de Newcastle United soulignée par le gouverneur du PIF
 
 - **X2** : NA – Aucun objectif explicitement documenté
 
@@ -159,7 +159,7 @@ Codage :
 
 - **Montant total rapporté** : 250 M$ USD
 
-- **Source** : Keating, S. (2022). _« Golf-Saudi-backed LIV Series a force for good », says DeChambeau_. Reuteurs. 
+- **Source** : Keating, S. (2022). _« Golf-Saudi-backed LIV Series a force for good », says DeChambeau_. Reuters. 
 
 Codage:
 
@@ -182,11 +182,11 @@ Codage:
 
 Codage:
 
-- **X1**: 2 – Pas directement mentionné, mais volonté de recruter joueurs de renommée mondiale et de faire de la ligue une des meilleures au monde
+- **X1**: 2 – Pas directement mentionné, mais volonté de recruter des joueurs de renommée mondiale et de faire de la ligue une des meilleures au monde
 
-- **X2**: 3 - Directeur sportif de la ligue reconnaît explicitement la volonté offrir du divertissement de qualité et des modèles à la population saoudienne
+- **X2**: 3 - Directeur sportif de la ligue reconnaît explicitement la volonté d'offrir du divertissement de qualité et des modèles à la population saoudienne
 
-- **Y**: 957 M$ USD au mercato estival 2023 – Approximatif, indicateur, ne correspond pas à l’argent investit par le PIF mais plutôt aux transferts dépensés par les clubs de la ligue. 
+- **Y**: 957 M$ USD au mercato estival 2023 – Approximatif, indicateur, ne correspond pas à l’argent investi par le PIF mais plutôt aux transferts dépensés par les clubs de la ligue. 
 
 - **Limite**: Le lien avec le PIF provient du subventionnement des clubs de la Saudi Pro League. Ce n'est donc pas le PIF directement qui achète les joueurs. 
 
@@ -196,13 +196,13 @@ Codage:
 Après avoir collecté certaines données dans l'analyse exploratoire, il convenait par la suite de concevoir des graphiques pour faciliter leur interprétation. À l'aide de quelques outils numériques, il a été possible de faire comme tel.
 
 ## *Présentation des outils*
-Premièrement, pour la visualisation des outils, Positron et R ont été utilisés pour la génération des deux graphiques. Pour se faire, les packages ggplot2 (création des graphiques), dplyr (manipulation des données) et tidyr (restructuration), qui avaient déjà été téléchargés lors de ce cours, ont été mobilisés. Le choix de ce langage est de ces package se base sur l’accessibilité vu sa gratuité, sa popularité dans le champ des sciences sociales et sa communauté d’utilisateur qui permet le recours à celle-ci pour éclairer certains questionnements.
+Premièrement, pour la visualisation des outils, Positron et R ont été utilisés pour la génération des deux graphiques. Pour ce faire, les packages ggplot2 (création des graphiques), dplyr (manipulation des données) et tidyr (restructuration), qui avaient déjà été téléchargés lors de ce cours, ont été mobilisés. Le choix de ce langage et de ces package se base sur l’accessibilité vu sa gratuité, sa popularité dans le champ des sciences sociales et sa communauté d’utilisateur qui permet le recours à celle-ci pour éclairer certains questionnements.
 
-Par la suite, ChatGPT a aussi été utilisé pour guider la création de graphique dans Positron, notamment lorsqu’il y avait des bugs avec le langage R dans la console, ou pour suggérer des suggestions artistiques pour le graphique. L’outil a été utilisé vu sa facilité d’utilisation, l’accès à son édition « Pro » et par continuité avec les autres étapes de ce travail.
+Par la suite, ChatGPT a aussi été utilisé pour guider la création de graphiques dans Positron, notamment lorsqu’il y avait des bugs avec le langage R dans la console, ou pour suggérer des suggestions artistiques pour le graphique. L’outil a été utilisé vu sa facilité d’utilisation, l’accès à son édition « Pro » et par continuité avec les autres étapes de ce travail.
 
 
 ## *Visualisation des données*
-Les données récoltées lors de la collecte peuvent donc être visualisées sous la forme de deux tableaux pour faciliter leur interprétation:
+Les données récoltées lors de la collecte peuvent donc être visualisées sous la forme de deux graphiques pour faciliter leur interprétation:
 
 ![Montants financiers documentés pour les trois initiatives sportives](images/graphique1.png){#fig-investissements width=95% fig-align="center"}
 
@@ -215,13 +215,13 @@ Les données récoltées lors de la collecte peuvent donc être visualisées sou
 
 - **Deuxième constat**: Selon le codage, elle est aussi celle où le potentiel d'influence internationale est le plus élevé.
 
-- **Troisième constat**: Elle est la seule où un potentiel de légitimation interne a pu être établit.
+- **Troisième constat**: Elle est la seule où un potentiel de légitimation interne a pu être établi.
 
-- **Lien avec H1**: Les résultats préliminaires provenant de la collecte de données semble être compatibles avec l'hypothèse du travail.
+- **Lien avec H1**: Les résultats préliminaires provenant de la collecte de données semblent être compatibles avec l'hypothèse du travail.
 
 Donc, cette collecte de données à plus petite échelle permet du moins de relever la pertinence de faire un projet de recherche plus large sur le même sujet. En effet, la présence d'une relation s'apparentant à celle présente dans l'argument théorique mérite d'être davantage étudiée.
 
-**Nuance méthodologique**: Ces résultats ne permettent toutefois pas d'établir une relation causale entre les variables étudiées plus haut. Il y a des valeurs manquantes, un très faible nombre d'initiatives testées (petit N) et la comparatibilité relativement limitée entre les initiatives limitent la confirmation de l'hypothèse.
+**Nuance méthodologique**: Ces résultats ne permettent toutefois pas d'établir une relation causale entre les variables étudiées plus haut. Il y a des valeurs manquantes, un très faible nombre d'initiatives testées (petit N) et la comparabilité relativement limitée entre les initiatives limitent la confirmation de l'hypothèse.
 
 # Discussion
 À la suite de la réalisation de ce projet, il convient de faire un bilan pour réviser les différentes étapes qui ont été réalisées, spécifier davantage l'utilisation des outils et discuter des limites qui sont ressorties.
@@ -233,9 +233,9 @@ Pour la collecte de données, la base de données Eureka a été employée. Le c
 
 ChatGPT a aussi été utilisé pour encadrer plusieurs étapes de cette recherche. De la formulation de la question de recherche au traitement des données, cet outil d’IA m’a permis de valider la robustesse des propos que j’avançais, de vérifier et corriger (de façon indirecte) des paragraphes, de guider le processus de création des graphiques avec le langage R et de structurer la présentation de ce travail.
 
-Quarto a été utilisé pour la rédaction, la création et l’intégration des données de ce document. Il s’agit encore une fois d’un outil reconnu en sciences sociales, très facile d’utilisation comparément à d’autres options (par exemple, LaTeX) et est un logiciel libre. Toutefois, la rédaction du projet a été faite dans un document Word, et a ensuite été recopiée dans un Quarto, où les mobilisations restantes (création de sections, caractères spéciaux, etc.) ont été réalisées.
+Quarto a été utilisé pour la rédaction, la création et l’intégration des données de ce document. Il s’agit encore une fois d’un outil reconnu en sciences sociales, très facile d’utilisation comparément à d’autres options (par exemple, LaTeX) et est un logiciel libre. Toutefois, la rédaction du projet a été faite dans un document Word, et a ensuite été recopiée dans Quarto, où les mobilisations restantes (création de sections, caractères spéciaux, etc.) ont été réalisées.
 
-Finalement, pour la publication du projet sur le site web, Git et GitHub ont été mobilisés, notamment pour assurer une transparence de la démarche, pour suivre la progression de façon publique (d’où l’utilisation d’un logiciel de versionnage réputé comme GitHub), pour sa grande communauté d’utilisateurs et sa popularité dans le champ de la recherche scientifique.  
+Finalement, pour la publication du projet sur le site web, Git et GitHub ont été mobilisés, notamment pour assurer une transparence de la démarche, pour suivre la progression de façon publique (d’où l’utilisation d’un logiciel de versionnage réputé comme GitHub), pour sa grande communauté d’utilisateur et sa popularité dans le champ de la recherche scientifique.  
 
 Dans l'ensemble le choix des outils se base davantage autour de trois critères important pour la recherche: la traçabilité, la transparence et surtout la réplicabilité de la démarche. Les outils mobilisés dans ce travail permettent donc en grande partie, mis à part l'utilisation de l'IA qui est toutefois bien documentée, d'en arriver à ces objectifs
 
